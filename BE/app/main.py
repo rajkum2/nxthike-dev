@@ -121,6 +121,8 @@ async def health():
     from app.database import async_session
     from app.services.storage import get_storage
 
+import utils.transport
+import utils.session
     db_ok = False
     try:
         async with async_session() as db:
